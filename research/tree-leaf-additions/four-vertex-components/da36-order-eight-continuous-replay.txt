@@ -1,0 +1,18 @@
+Whole-run exit status: 0
+Orbit generator: fe9d6a60a4118ae2da34d699abd913b0e47e2428153dd3f36e1ac4c4a10b4a3b
+Generated masks: 62b7d8d01f5790d376b0d7aa826a4c704e7bd41a6ce49a15a79a8788c5e4f9ae
+Continuous checker: b4894e72ca23b58d1e4a57426d093e8f98fddec49cfc28bcd2a4f4044117f2da
+Range 0:120: {'marked tail': 108, 'completion': 12}, degrees {'marked tail': 1834, 'completion': 2423}.
+Range 120:240: {'completion': 24, 'marked tail': 96}, degrees {'completion': 2478, 'marked tail': 1650}.
+Range 240:360: {'marked tail': 65, 'completion': 55}, degrees {'marked tail': 1636, 'completion': 2465}.
+Range 360:500: {'completion': 117, 'marked tail': 23}, degrees {'completion': 2456, 'marked tail': 1474}.
+Range 500:725: {'completion': 128, 'marked tail': 97}, degrees {'completion': 2465, 'marked tail': 1627}.
+Range 725:950: {'marked tail': 112, 'completion': 113}, degrees {'marked tail': 1616, 'completion': 2487}.
+Range 950:1600: {'marked tail': 120, 'completion': 530}, degrees {'marked tail': 1591, 'completion': 2472}.
+Range 1600:3200: {'completion': 1496, 'marked tail': 104}, degrees {'completion': 2487, 'marked tail': 1440}.
+Range 3200:4800: {'completion': 1534, 'marked tail': 66}, degrees {'completion': 2467, 'marked tail': 799}.
+Range 4800:6400: {'completion': 1547, 'marked tail': 53}, degrees {'completion': 2487, 'marked tail': 1442}.
+Range 6400:8000: {'completion': 1591, 'marked tail': 9}, degrees {'completion': 2275, 'marked tail': 1447}.
+Range 8000:9600: {'completion': 1592, 'marked tail': 8}, degrees {'completion': 2263, 'marked tail': 396}.
+Range 9600:11117: {'completion': 1507, 'marked tail': 9, 'clique': 1}, degrees {'completion': 2062, 'marked tail': 99, 'clique': 0}.
+Total: 11,117 connected representatives; 10,246 completion; 870 marked tail; 1 clique.

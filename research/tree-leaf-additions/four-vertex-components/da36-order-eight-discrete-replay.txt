@@ -1,0 +1,15 @@
+Discrete checker: 650644fa45bb6f17ca443a014810d7ddb9e21e5380832b48fe1a966117bcbd23
+Range 0:120: {'completion': 120}, prefixes {'completion': 41}.
+Range 120:240: {'completion': 120}, prefixes {'completion': 30}.
+Range 240:360: {'completion': 120}, prefixes {'completion': 32}.
+Range 360:500: {'completion': 140}, prefixes {'completion': 38}.
+Range 500:725: {'completion': 225}, prefixes {'completion': 33}.
+Range 725:950: {'completion': 225}, prefixes {'completion': 41}.
+Range 950:1600: {'completion': 650}, prefixes {'completion': 122}.
+Range 1600:3200: {'completion': 1600}, prefixes {'completion': 101}.
+Range 3200:4800: {'completion': 1598, 'marked tail': 2}, prefixes {'completion': 121, 'marked tail': 7}.
+Range 4800:6400: {'completion': 1599, 'marked tail': 1}, prefixes {'completion': 102, 'marked tail': 4}.
+Range 6400:8000: {'completion': 1600}, prefixes {'completion': 94}.
+Range 8000:9600: {'completion': 1599, 'marked tail': 1}, prefixes {'completion': 124, 'marked tail': 7}.
+Range 9600:11117: {'completion': 1511, 'marked tail': 5, 'clique': 1}, prefixes {'completion': 123, 'marked tail': 4, 'clique': 0}.
+Total: 11,117 connected representatives; 11,107 completion; 9 marked tail; 1 clique.
