@@ -62,20 +62,25 @@ def check_outside_comparison():
         print(f"{name}: positive transformed coefficients through degree {expected_degree}.")
 
 
+def marked_density_terms(graph, terminal, first, second):
+    order = len(graph)
+    cemetery = order
+    augmented = add_edges(graph + [set()], [(x, cemetery) for x in range(order)])
+    lap = laplacian(augmented)
+    tail_vertices = tuple(x for x in range(order) if x != terminal)
+    terms = defaultdict(Q)
+    for tail in edge_subsets(tail_vertices):
+        hit = harmonic(lap, [terminal, cemetery, *tail])
+        rate = 1 - sum(hit[x][1] for x in range(order)) / order
+        mobius = (-1)**len(tail) * sum(hit[x][0] for x in range(order)) / order
+        terms[rate] += (hit[first][1] - hit[second][1]) * mobius
+    return {rate: coefficient for rate, coefficient in terms.items() if coefficient}
+
+
 def check_four_cycle():
     b, opposite, adjacent = 0, 2, 1
-    cemetery = 4
-    graph = add_edges([set() for _ in range(5)], [*CYCLE, *((x, cemetery) for x in range(4))])
-    lap = laplacian(graph)
-    target_sets = [target for target in edge_subsets((0, 1, 2, 3)) if b in target]
-    avoidance = avoidance_table(CYCLE)
-    terms = defaultdict(Q)
-    for target in target_sets:
-        rate, avoid = avoidance[target]
-        hit = harmonic(lap, [b, cemetery, *(x for x in target if x != b)])
-        mobius = (-1)**(len(target) - 1) * sum(hit[x][0] for x in range(4)) / 4
-        terms[rate] += (avoid[opposite] - avoid[adjacent]) * mobius
-    terms = {rate: coefficient for rate, coefficient in terms.items() if coefficient}
+    graph = add_edges([set() for _ in range(4)], CYCLE)
+    terms = marked_density_terms(graph, b, opposite, adjacent)
     assert terms == {Q(15, 28): Q(15, 196), Q(3, 4): -Q(3, 16), Q(5, 6): Q(5, 36), Q(11, 12): -Q(1, 36)}
     coefficients = bernstein_coefficients({int(84 * rate) - 45: coefficient for rate, coefficient in terms.items()})
     assert min(coefficients) == Q(1, 7056)
