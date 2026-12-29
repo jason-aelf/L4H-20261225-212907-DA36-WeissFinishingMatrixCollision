@@ -9,6 +9,7 @@ The proofs are in the notes. Exact rational enumeration is available from the sa
 ```sh
 python3 check_da36_boundary.py
 python3 check_da36_tree_collision.py
+python3 check_da36_sibling_additions.py
 ```
 
 Original notes and verification code are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
