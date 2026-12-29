@@ -45,3 +45,9 @@ Indeed a future finishing leaf outside \(A\) remains the same for the full proce
 using \(\rho_x(A)\le q_x(Z_A)\le1\). If \(B\) is another component, sum (2) or (3) over \(b\in B\) to obtain the corresponding constraint on finishing in \(B\) from outside \(B\). Summing the first inequality of (3) over all outside leaves recovers the necessary upper bound in (1).
 
 These statements leave open the case where all non-singleton components have one-block cover probabilities below (1) and there is no untouched leaf. An untouched leaf is already excluded by the separate sibling-edge argument. [Sibling-edge argument](da36-sibling-additions.md)
+
+## Exact checks
+
+A rational inclusion–exclusion computation verifies the one-block probabilities for clique sizes two through nine. The same checker verifies the within-component inequality against the actual uniform-start finishing probabilities for all 96 labelled star augmentations with three to five leaves whose disconnected added graph has a clique component of size at least two. [Checker](check_da36_star_clique_components.py)
+
+[WeissCliqueBlock.lean](WeissCliqueBlock.lean) checks the clique product and the threshold inequality. The probability argument is given above. The Lean file was verified with Lean 4.35.0 and Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` using trust level zero, warnings as errors and `leanchecker`.
