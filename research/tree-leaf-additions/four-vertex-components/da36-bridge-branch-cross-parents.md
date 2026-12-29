@@ -27,3 +27,20 @@ Each fork has at least one untouched leaf, so all cross-fork additions fit in a 
 | \(36,37,46,47\) | 6 |
 
 The checker solves the 512 Dirichlet systems for each representative. It groups terms by their rational geometric base, normalizes by the largest base, and orients the leading coefficient positively. After checking the displayed initial values exactly, its leading coefficient exceeds the absolute sum of all negative terms. Those terms decrease in magnitude at all later integers, proving the claimed sign. This uses the same geometric certifier as for sibling additions but a deterministic entry vertex and a single exit edge. For the smallest two-matching example an independent computation of the full finishing matrices gives outside probability difference zero in the tree and \(-680463716065795681/15603633919446422850\) in the augmented graph. [Exact branch checker](check_da36_bridge_branch.py)
+
+## A seven-vertex branch template
+
+Let the hanging branch instead consist of an edge \(01\), with leaves \(2,3\) adjacent to 0 and leaves \(4,5,6\) adjacent to 1. Its bridge to the rest of the tree is at 0. Add any nonempty set of cross-fork leaf edges in the branch, leaving an untouched leaf at vertex 1. The two starts chosen above are now the touched leaf 4 and the untouched leaf 6 on that fork. The block still starts at 0 on each future visit, the exit is always across the outside bridge, and the proof is unchanged.
+
+The order of the forks can no longer be interchanged while fixing the bridge. The two-edge case with a shared endpoint therefore contributes two separate representatives. All six possibilities are checked below.
+
+| Added cross-fork edges | Number of checked values before the infinite bound |
+| --- | ---: |
+| \(24\) | 3 |
+| \(24,35\) | 3 |
+| \(24,34\) | 2 |
+| \(24,25\) | 3 |
+| \(24,25,35\) | 2 |
+| \(24,25,34,35\) | 2 |
+
+The smallest attachment adds a single outside leaf at 0. It gives the double star with three leaves at each original fork, where this outside leaf can be chosen to be one not incident to any added edge. The checker also evaluates the complete eight-vertex finishing matrices for the matching pattern.
