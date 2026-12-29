@@ -5,6 +5,7 @@
 - [Sibling leaf additions](da36-sibling-additions.md) excludes sibling additions with an untouched leaf and perfect matching additions to a star.
 
 - [Clique components of star additions](da36-star-clique-components.md) gives a broader exclusion using the first reset of the leaf trace.
+- [Three-vertex path components](da36-star-reset-integrals.md) give a strict comparison via component completion times.
 
 The proofs are in the notes. Exact rational enumeration is available from the same directory using Python with assertions enabled.
 

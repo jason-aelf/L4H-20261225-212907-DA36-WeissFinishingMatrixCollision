@@ -86,4 +86,4 @@ From a starting leaf \(x\in A\), the probability of finishing in \(B\) is the in
 \]
 The original star gives \(|B|/(k-1)\) from both starting leaves. Thus the matrices differ for arbitrary other added components, including any number of additional three-vertex paths.
 
-[WeissPathBlock.lean](WeissPathBlock.lean) verifies the polynomial sign for every $0<z\\le1$. The exact rational checker `python3 check_da36_reset_integrals.py` verifies the eight Dirichlet coefficients and five finishing comparisons. The probability model and the integration argument are proved in the note.
+[WeissPathBlock.lean](WeissPathBlock.lean) verifies the polynomial sign for every $0<z\le1$. The exact rational checker `python3 check_da36_reset_integrals.py` verifies the eight Dirichlet coefficients and five finishing comparisons. The probability model and the integration argument are proved in the note.
